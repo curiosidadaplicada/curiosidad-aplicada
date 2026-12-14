@@ -1,27 +1,91 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Curiosidad Aplicada</title>
-<meta name="description" content="Las mejores respuestas empiezan con una buena pregunta.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d2e">
+  <meta name="description" content="Curiosidad Aplicada — Las mejores respuestas empiezan con una buena pregunta. Edición Navidad 2026.">
+  <title>Curiosidad Aplicada · Navidad 2026</title>
+  <link rel="preload" href="images/gaby-peek-christmas.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="holiday-theme">
-<div class="holiday-lights" aria-hidden="true">
-  <span></span><span></span><span></span><span></span><span></span><span></span>
-  <span></span><span></span><span></span><span></span><span></span><span></span>
-</div>
-<div class="snow" aria-hidden="true">
-  <i>❄</i><i>•</i><i>❅</i><i>•</i><i>❄</i><i>•</i><i>❅</i><i>•</i>
-  <i>❄</i><i>•</i><i>❅</i><i>•</i><i>❄</i><i>•</i><i>❅</i><i>•</i>
-</div>
-<main class="page">
-  <div class="holiday-frame">
-    <div class="holiday-corner holiday-corner-left" aria-hidden="true">✦</div>
-    <img class="hero-image" src="images/curiosidad-aplicada-hero.png" alt="Curiosidad Aplicada">
-    <div class="holiday-corner holiday-corner-right" aria-hidden="true">✦</div>
+<body>
+  <div class="sky" aria-hidden="true">
+    <span class="star star-1"></span><span class="star star-2"></span>
+    <span class="star star-3"></span><span class="star star-4"></span>
+    <span class="star star-5"></span><span class="star star-6"></span>
+    <span class="snowflake snow-1"></span><span class="snowflake snow-2"></span>
+    <span class="snowflake snow-3"></span><span class="snowflake snow-4"></span>
+    <span class="snowflake snow-5"></span><span class="snowflake snow-6"></span>
+    <span class="snowflake snow-7"></span><span class="snowflake snow-8"></span>
   </div>
-</main>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Curiosidad Aplicada, inicio">
+      <span class="brand-lens" aria-hidden="true"></span>
+      <span>Curiosidad <strong>Aplicada</strong></span>
+    </a>
+    <span class="edition">Navidad · 2026</span>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Una edición para mirar el mundo con asombro</p>
+        <h1>Esta Navidad,<br><em>regala una buena pregunta.</em></h1>
+        <p class="promise">Las mejores respuestas empiezan con una buena pregunta.</p>
+        <a class="discover" href="#descubrir">
+          <span>Descubre la magia de preguntar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+        </a>
+      </div>
+
+      <div class="wonder-scene" aria-label="Gaby pequeña observa un cielo navideño lleno de preguntas">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="curiosity-token token-map" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 11l11-4 12 4 11-4v30l-11 4-12-4-11 4z"/><path d="M18 7v30m12-26v30"/></svg></div>
+        <div class="curiosity-token token-star" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m24 5 5.4 11 12.1 1.8-8.8 8.5 2.1 12L24 32.7l-10.8 5.6 2.1-12-8.8-8.5L18.6 16z"/></svg></div>
+        <div class="curiosity-token token-book" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 10c8-2 14 0 18 4v27c-4-4-10-6-18-4zm36 0c-8-2-14 0-18 4v27c4-4 10-6 18-4z"/></svg></div>
+
+        <div class="moon-window">
+          <div class="window-stars" aria-hidden="true">✦ <span>·</span> ✧</div>
+          <div class="gaby-crop"><img src="images/gaby-peek-christmas.webp" width="1024" height="520" alt="Gaby pequeña, curiosa, asomándose"></div>
+          <div class="question-orb" aria-hidden="true">?</div>
+        </div>
+        <div class="warm-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="discovery" id="descubrir">
+      <div class="discovery-heading">
+        <p class="eyebrow dark"><span aria-hidden="true">✦</span> Curiosidad para compartir</p>
+        <h2>Una pregunta puede<br>abrir mundos enteros.</h2>
+      </div>
+      <div class="question-cards">
+        <article class="question-card card-sky">
+          <span class="card-number">01</span>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="11"/><path d="M32 5v9m0 36v9M5 32h9m36 0h9M13 13l7 7m24 24 7 7m0-38-7 7M20 44l-7 7"/></svg>
+          <p>¿Por qué algunas estrellas parecen brillar más que otras?</p>
+        </article>
+        <article class="question-card card-map">
+          <span class="card-number">02</span>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25"/><path d="M15 32h34M32 7c8 8 12 17 12 25S40 49 32 57M32 7c-8 8-12 17-12 25s4 17 12 25"/></svg>
+          <p>¿Cómo sabe una brújula dónde está el norte?</p>
+        </article>
+        <article class="question-card card-time">
+          <span class="card-number">03</span>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 7h32M16 57h32M20 7c0 13 7 17 12 25-5 8-12 12-12 25m24-50c0 13-7 17-12 25 5 8 12 12 12 25"/></svg>
+          <p>¿Cómo puede una pequeña semilla saber cuándo crecer?</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" aria-label="Mensaje final">
+      <div class="gift-question" aria-hidden="true"><span class="gift-lid"></span><span class="gift-box"></span><b>?</b></div>
+      <div><p>Lo más bonito de descubrir algo</p><h2>es encontrar la próxima pregunta.</h2></div>
+    </section>
+  </main>
+
+  <footer><span>Curiosidad Aplicada</span><span>Navidad 2026 · Muy pronto</span></footer>
 </body>
 </html>
